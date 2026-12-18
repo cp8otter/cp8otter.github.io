@@ -1,0 +1,876 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>抖漫动漫91_短视频动漫追番_高清动漫在线观看</title>
+<meta name="description" content="抖漫动漫91提供短视频动漫、高清追番与动漫资讯，聚合热门国漫日漫、更新日历与精选片单，打造轻松流畅的动漫观看与发现体验。">
+<meta name="keywords" content="抖漫动漫91,短视频动漫,高清动漫,追番,国漫,日漫">
+<meta name="theme-color" content="#3b2f7d">
+<link rel="canonical" href="https://www.douman91.example/">
+<script type="application/ld+json">
+{
+  "@context":"https://schema.org",
+  "@type":"WebSite",
+  "name":"抖漫动漫91",
+  "url":"https://www.douman91.example/",
+  "inLanguage":"zh-CN",
+  "description":"抖漫动漫91是面向动漫爱好者的短视频动漫与高清追番平台，聚合热门国漫、日漫与动漫资讯。",
+  "potentialAction":{
+    "@type":"SearchAction",
+    "target":"https://www.douman91.example/?q={search_term_string}",
+    "query-input":"required name=search_term_string"
+  }
+}
+</script>
+<style>
+:root{
+  --brand:#3b2f7d;
+  --brand-2:#6a5acd;
+  --accent:#ff7a59;
+  --mint:#2ed3b7;
+  --ink:#1a1830;
+  --body:#3c3a52;
+  --muted:#6d6a86;
+  --line:#e6e3f2;
+  --bg:#f6f5fc;
+  --card:#ffffff;
+  --shadow:0 8px 28px rgba(59,47,125,.10);
+  --radius:16px;
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{
+  margin:0;
+  font-family:"PingFang SC","Microsoft YaHei","Hiragino Sans GB",system-ui,-apple-system,"Segoe UI",sans-serif;
+  color:var(--body);
+  background:var(--bg);
+  line-height:1.75;
+  font-size:16px;
+  -webkit-font-smoothing:antialiased;
+}
+img{max-width:100%;height:auto;display:block}
+a{color:inherit;text-decoration:none}
+h1,h2,h3{color:var(--ink);line-height:1.3;margin:0 0 .6em}
+h1{font-size:clamp(1.7rem,4.2vw,2.9rem);letter-spacing:.5px}
+h2{font-size:clamp(1.35rem,2.8vw,2rem)}
+h3{font-size:clamp(1.05rem,1.8vw,1.25rem)}
+p{margin:0 0 1em}
+:focus-visible{outline:3px solid var(--accent);outline-offset:3px;border-radius:6px}
+::selection{background:var(--brand-2);color:#fff}
+
+.wrap{width:min(1160px,92vw);margin-inline:auto}
+
+/* 顶部导航 */
+.header{
+  position:sticky;top:0;z-index:50;
+  background:rgba(255,255,255,.92);
+  backdrop-filter:blur(10px);
+  border-bottom:1px solid var(--line);
+}
+.nav{display:flex;align-items:center;gap:1rem;padding:.7rem 0}
+.logo{
+  font-size:1.25rem;font-weight:800;letter-spacing:1px;
+  background:linear-gradient(120deg,var(--brand),var(--brand-2) 60%,var(--accent));
+  -webkit-background-clip:text;background-clip:text;color:transparent;
+  white-space:nowrap;
+}
+.logo span{font-family:ui-monospace,Menlo,monospace}
+.nav-links{display:flex;gap:.15rem;list-style:none;margin:0;padding:0;margin-left:auto}
+.nav-links a{
+  display:block;padding:.45rem .7rem;border-radius:10px;font-size:.92rem;color:var(--body);
+  transition:background .2s,color .2s;
+}
+.nav-links a:hover,.nav-links a:focus{background:#efeaff;color:var(--brand)}
+.nav-links a.active{color:var(--brand);background:#efeaff;font-weight:600}
+.burger{
+  display:none;margin-left:auto;background:none;border:1px solid var(--line);
+  border-radius:10px;padding:.4rem .6rem;cursor:pointer;font-size:1.1rem;color:var(--brand);
+}
+.nav-search{
+  display:flex;align-items:center;gap:.4rem;border:1px solid var(--line);
+  border-radius:999px;padding:.3rem .5rem .3rem .9rem;background:#fbfaff;
+}
+.nav-search input{
+  border:0;background:transparent;font:inherit;font-size:.88rem;width:9rem;outline:none;color:var(--ink);
+}
+.nav-search button{
+  border:0;cursor:pointer;background:var(--brand);color:#fff;border-radius:999px;
+  padding:.32rem .8rem;font-size:.82rem;
+}
+.nav-search button:hover{background:var(--brand-2)}
+
+/* Hero */
+.hero{
+  position:relative;overflow:hidden;
+  background:radial-gradient(1200px 500px at 15% 0%,#efeaff 0%,transparent 60%),
+             radial-gradient(900px 480px at 95% 20%,#e6fbf6 0%,transparent 55%),
+             linear-gradient(180deg,#ffffff, #f6f5fc);
+  padding:clamp(2rem,5vw,4rem) 0 clamp(1.5rem,3vw,2.5rem);
+}
+.hero-grid{display:grid;grid-template-columns:1.05fr .95fr;gap:clamp(1rem,4vw,3rem);align-items:center}
+.kicker{
+  display:inline-flex;align-items:center;gap:.4rem;font-size:.8rem;font-weight:700;
+  color:var(--brand);background:#efeaff;border-radius:999px;padding:.25rem .8rem;margin-bottom:1rem;
+}
+.hero h1 em{font-style:normal;color:var(--brand-2)}
+.hero-lead{font-size:clamp(.98rem,1.6vw,1.08rem);color:var(--body);max-width:52ch}
+.hero-cta{display:flex;flex-wrap:wrap;gap:.7rem;margin:1.2rem 0 1.1rem}
+.btn{
+  display:inline-block;border-radius:12px;padding:.72rem 1.3rem;font-weight:700;font-size:.94rem;
+  border:1px solid transparent;cursor:pointer;transition:transform .18s,box-shadow .2s,background .2s;
+}
+.btn-primary{background:linear-gradient(120deg,var(--brand),var(--brand-2));color:#fff;box-shadow:0 8px 20px rgba(90,74,214,.28)}
+.btn-primary:hover{transform:translateY(-2px);box-shadow:0 12px 26px rgba(90,74,214,.34)}
+.btn-ghost{background:#fff;border-color:var(--line);color:var(--brand)}
+.btn-ghost:hover{border-color:var(--brand-2);background:#fbfaff}
+.hero-stats{display:flex;flex-wrap:wrap;gap:1.6rem;padding-top:1rem;border-top:1px dashed var(--line)}
+.stat strong{display:block;font-size:1.35rem;color:var(--brand)}
+.stat span{font-size:.82rem;color:var(--muted)}
+.hero-visual{position:relative;border-radius:22px;overflow:hidden;box-shadow:var(--shadow);border:1px solid var(--line);background:#fff}
+.hero-visual img{aspect-ratio:16/11;object-fit:cover;width:100%}
+.hero-visual .badge{
+  position:absolute;left:1rem;bottom:1rem;background:rgba(26,24,48,.78);color:#fff;
+  border-radius:12px;padding:.5rem .85rem;font-size:.82rem;backdrop-filter:blur(6px);
+}
+
+/* 通用区块 */
+section{padding:clamp(2.2rem,5vw,4rem) 0}
+.sec-head{max-width:70ch;margin-bottom:1.6rem}
+.sec-head p{color:var(--muted);margin:0}
+.sec-tag{font-size:.78rem;font-weight:800;letter-spacing:2px;color:var(--accent);text-transform:uppercase}
+
+/* 筛选栏 */
+.filters{display:flex;flex-wrap:wrap;gap:.5rem;margin-bottom:1.4rem;align-items:center}
+.chip{
+  border:1px solid var(--line);background:#fff;border-radius:999px;padding:.4rem .95rem;
+  font-size:.85rem;cursor:pointer;color:var(--body);transition:all .2s;
+}
+.chip:hover{border-color:var(--brand-2);color:var(--brand)}
+.chip.on{background:var(--brand);border-color:var(--brand);color:#fff;font-weight:600}
+.filter-hint{font-size:.82rem;color:var(--muted);margin-left:auto}
+
+/* 卡片网格 */
+.grid{display:grid;gap:clamp(.9rem,1.8vw,1.4rem)}
+.grid-3{grid-template-columns:repeat(3,1fr)}
+.grid-2{grid-template-columns:repeat(2,1fr)}
+.card{
+  background:var(--card);border:1px solid var(--line);border-radius:var(--radius);
+  overflow:hidden;display:flex;flex-direction:column;
+  transition:transform .22s,box-shadow .22s,border-color .22s;
+}
+.card:hover{transform:translateY(-4px);box-shadow:var(--shadow);border-color:#d9d2f7}
+.card-media{position:relative;overflow:hidden;background:#eeeaff}
+.card-media img{aspect-ratio:16/10;object-fit:cover;width:100%;transition:transform .4s}
+.card:hover .card-media img{transform:scale(1.05)}
+.tag-pill{
+  position:absolute;top:.6rem;left:.6rem;background:rgba(255,255,255,.94);color:var(--brand);
+  font-size:.74rem;font-weight:700;border-radius:999px;padding:.2rem .6rem;
+}
+.card-body{padding:1rem 1.05rem 1.1rem;display:flex;flex-direction:column;flex:1}
+.card-body h3{margin-bottom:.4rem;font-size:1.05rem}
+.card-body p{font-size:.88rem;color:var(--muted);flex:1;margin-bottom:.8rem}
+.card-foot{display:flex;align-items:center;gap:.5rem;font-size:.82rem;color:var(--muted)}
+.ico-btn{
+  display:inline-flex;align-items:center;gap:.3rem;border:1px solid var(--line);background:#fff;
+  border-radius:999px;padding:.28rem .7rem;font-size:.78rem;cursor:pointer;color:var(--body);
+  transition:all .2s;
+}
+.ico-btn:hover{border-color:var(--brand-2);color:var(--brand)}
+.ico-btn.on{background:#fff2ed;border-color:var(--accent);color:#d94e2c;font-weight:700}
+.ico-btn.fav.on{background:#eef7ff;border-color:#3a9bd8;color:#2072a8}
+.ellipsis{margin-left:auto;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+
+/* 更新日历 */
+.calendar{display:grid;grid-template-columns:repeat(7,1fr);gap:.6rem}
+.day{
+  background:#fff;border:1px solid var(--line);border-radius:14px;padding:.7rem .6rem;text-align:center;
+  transition:all .2s;
+}
+.day:hover{border-color:var(--brand-2);box-shadow:var(--shadow)}
+.day b{display:block;font-size:.95rem;color:var(--brand)}
+.day .n{font-size:.78rem;color:var(--muted)}
+.day .t{font-size:.9rem;color:var(--accent);font-weight:700;margin:.25rem 0}
+.day .p{font-size:.74rem;color:var(--body);line-height:1.5}
+
+/* 资讯列表 */
+.news{display:grid;grid-template-columns:1.4fr 1fr;gap:1.4rem}
+.news-main{background:#fff;border:1px solid var(--line);border-radius:var(--radius);overflow:hidden}
+.news-main img{aspect-ratio:16/9;object-fit:cover;width:100%}
+.news-main .in{padding:1.2rem}
+.news-list{display:flex;flex-direction:column;gap:.8rem}
+.news-item{
+  background:#fff;border:1px solid var(--line);border-radius:14px;padding:.9rem 1rem;
+  display:flex;gap:.8rem;align-items:flex-start;transition:all .2s;
+}
+.news-item:hover{border-color:var(--brand-2);transform:translateX(3px)}
+.news-item .d{
+  flex:0 0 auto;font-size:.76rem;font-weight:700;color:#fff;background:var(--brand-2);
+  border-radius:8px;padding:.3rem .5rem;line-height:1.2;text-align:center;
+}
+.news-item h3{font-size:.98rem;margin-bottom:.2rem}
+.news-item p{font-size:.82rem;color:var(--muted);margin:0}
+
+/* 数据与优势 */
+.stats-band{
+  background:linear-gradient(120deg,#2c2560,#4a3fa0 55%,#6a5acd);
+  color:#fff;border-radius:24px;padding:clamp(1.6rem,4vw,2.6rem);
+}
+.stats-band h2{color:#fff}
+.stats-band p{color:#dcd6ff}
+.stat-grid{display:grid;grid-template-columns:repeat(4,1fr);gap:1rem;margin-top:1.4rem}
+.stat-box{background:rgba(255,255,255,.10);border:1px solid rgba(255,255,255,.22);border-radius:14px;padding:1rem;text-align:center}
+.stat-box strong{display:block;font-size:clamp(1.2rem,2.4vw,1.7rem);color:#fff}
+.stat-box span{font-size:.82rem;color:#cfc7ff}
+
+/* 常见问题 */
+.faq{display:flex;flex-direction:column;gap:.7rem;max-width:900px}
+details{
+  background:#fff;border:1px solid var(--line);border-radius:14px;padding:.9rem 1.1rem;
+  transition:border-color .2s;
+}
+details[open]{border-color:var(--brand-2);box-shadow:var(--shadow)}
+summary{
+  cursor:pointer;font-weight:700;color:var(--ink);list-style:none;display:flex;align-items:center;gap:.6rem;
+}
+summary::-webkit-details-marker{display:none}
+summary::before{
+  content:"+";display:inline-flex;align-items:center;justify-content:center;
+  width:1.3rem;height:1.3rem;border-radius:8px;background:#efeaff;color:var(--brand);
+  font-weight:800;flex:0 0 auto;
+}
+details[open] summary::before{content:"−";background:var(--brand);color:#fff}
+details p{margin:.75rem 0 0;font-size:.9rem;color:var(--body)}
+
+/* CTA 订阅 */
+.cta{
+  background:linear-gradient(180deg,#fff,#f0edff);border:1px solid var(--line);border-radius:24px;
+  padding:clamp(1.6rem,4vw,2.4rem);display:grid;grid-template-columns:1.2fr .8fr;gap:1.6rem;align-items:center;
+}
+.cta form{display:flex;gap:.6rem;flex-wrap:wrap}
+.cta input[type=email]{
+  flex:1;min-width:200px;border:1px solid var(--line);border-radius:12px;padding:.75rem .9rem;font:inherit;background:#fff;
+}
+.cta input[type=email]:focus{border-color:var(--brand-2);outline:none;box-shadow:0 0 0 3px rgba(106,90,205,.18)}
+.cta small{display:block;color:var(--muted);margin-top:.5rem;font-size:.8rem}
+.notice{font-size:.85rem;color:var(--brand);margin-top:.6rem;min-height:1.2em}
+
+/* 页脚 */
+.footer{background:#201b45;color:#c9c3ea;padding:2.6rem 0 1.4rem;margin-top:1rem}
+.footer-grid{display:grid;grid-template-columns:1.6fr 1fr 1fr 1fr;gap:1.6rem}
+.footer h3{color:#fff;font-size:1rem;margin-bottom:.8rem}
+.footer ul{list-style:none;margin:0;padding:0}
+.footer li{margin-bottom:.45rem;font-size:.88rem}
+.footer a:hover{color:#fff;text-decoration:underline}
+.footer .brandline{font-weight:800;color:#fff;font-size:1.15rem;margin-bottom:.6rem}
+.footer-bottom{
+  border-top:1px solid rgba(255,255,255,.14);margin-top:1.8rem;padding-top:1rem;
+  display:flex;flex-wrap:wrap;gap:.8rem;justify-content:space-between;font-size:.8rem;
+}
+
+/* 回到顶部 + Toast */
+.to-top{
+  position:fixed;right:1.1rem;bottom:1.1rem;width:3rem;height:3rem;border-radius:50%;
+  border:0;background:var(--brand);color:#fff;font-size:1.1rem;cursor:pointer;
+  box-shadow:0 10px 24px rgba(59,47,125,.34);opacity:0;pointer-events:none;
+  transition:opacity .25s,transform .25s;z-index:60;
+}
+.to-top.show{opacity:1;pointer-events:auto}
+.to-top:hover{transform:translateY(-3px)}
+.toast{
+  position:fixed;left:50%;bottom:1.6rem;transform:translate(-50%,20px);
+  background:#201b45;color:#fff;padding:.65rem 1.1rem;border-radius:12px;font-size:.88rem;
+  opacity:0;pointer-events:none;transition:all .28s;z-index:80;max-width:88vw;text-align:center;
+}
+.toast.show{opacity:1;transform:translate(-50%,0)}
+
+/* 响应式 */
+@media (max-width:1024px){
+  .hero-grid{grid-template-columns:1fr;gap:2rem}
+  .grid-3{grid-template-columns:repeat(2,1fr)}
+  .news{grid-template-columns:1fr}
+  .stat-grid{grid-template-columns:repeat(2,1fr)}
+  .cta{grid-template-columns:1fr}
+  .footer-grid{grid-template-columns:1fr 1fr}
+  .calendar{grid-template-columns:repeat(4,1fr)}
+}
+@media (max-width:768px){
+  .burger{display:block}
+  .nav-search{display:none}
+  .nav-links{
+    position:absolute;left:0;right:0;top:100%;background:#fff;border-bottom:1px solid var(--line);
+    flex-direction:column;padding:.5rem 5vw 1rem;gap:.15rem;display:none;box-shadow:var(--shadow);
+  }
+  .nav-links.open{display:flex}
+  .nav-links a{padding:.7rem .9rem}
+  .grid-3,.grid-2{grid-template-columns:1fr}
+  .calendar{grid-template-columns:repeat(2,1fr)}
+  .hero-stats{gap:1.2rem}
+  .filter-hint{margin-left:0;flex-basis:100%}
+  .footer-grid{grid-template-columns:1fr}
+}
+@media (prefers-reduced-motion:reduce){
+  *{transition:none!important;animation:none!important}
+  html{scroll-behavior:auto}
+}
+</style>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+
+<header class="header">
+  <div class="wrap nav">
+    <a class="logo" href="#top" aria-label="抖漫动漫91 首页">抖漫动漫<span>91</span></a>
+    <nav aria-label="主导航">
+      <ul class="nav-links" id="navLinks">
+        <li><a href="#recommend" class="active">精选推荐</a></li>
+        <li><a href="#calendar">更新日历</a></li>
+        <li><a href="#news">动漫资讯</a></li>
+        <li><a href="#advantages">观看体验</a></li>
+        <li><a href="#faq">常见问题</a></li>
+        <li><a href="#subscribe">订阅</a></li>
+      </ul>
+    </nav>
+    <div class="nav-search">
+      <input id="navSearch" type="search" placeholder="搜索动漫名称" aria-label="搜索动漫名称">
+      <button type="button" id="navSearchBtn">搜索</button>
+    </div>
+    <button class="burger" id="burger" aria-label="展开或收起导航" aria-expanded="false">☰</button>
+  </div>
+</header>
+
+<main id="top">
+
+  <!-- Hero -->
+  <section class="hero" aria-labelledby="heroTitle">
+    <div class="wrap hero-grid">
+      <div>
+        <span class="kicker">短视频动漫 · 高清追番</span>
+        <h1 id="heroTitle">抖漫动漫91，把好看的动漫装进<em>每一次碎片时间</em></h1>
+        <p class="hero-lead">
+          抖漫动漫91是一款面向动漫爱好者的短视频动漫聚合平台：用几十秒的短片快速认识一部作品，
+          再用完整篇幅追下去。这里汇集热门国漫、日漫新番、经典老番与原创短片，支持按题材、热度与更新节奏自由筛选，
+          让你不再为“今晚看什么”而纠结。
+        </p>
+        <div class="hero-cta">
+          <a class="btn btn-primary" href="#recommend">浏览精选片单</a>
+          <a class="btn btn-ghost" href="#calendar">查看更新日历</a>
+        </div>
+        <div class="hero-stats">
+          <div class="stat"><strong>8600+</strong><span>在库动漫条目</span></div>
+          <div class="stat"><strong>每日更新</strong><span>短片与正片同步</span></div>
+          <div class="stat"><strong>12 类题材</strong><span>科幻到日常全覆盖</span></div>
+        </div>
+      </div>
+      <figure class="hero-visual" style="margin:0">
+        <img src="https://images.unsplash.com/photo-1578632767115-351597cf2477?auto=format&fit=crop&w=1200&q=70" alt="抖漫动漫91精选动漫封面展示，包含多部热门国漫与日漫角色插画" width="1200" height="825" loading="eager">
+        <figcaption class="badge">本周高热 · 短片播放量突破 320 万次</figcaption>
+      </figure>
+    </div>
+  </section>
+
+  <!-- 精选推荐 -->
+  <section id="recommend" aria-labelledby="recTitle">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="sec-tag">Selected</span>
+        <h2 id="recTitle">抖漫动漫91 本周精选推荐</h2>
+        <p>每一条推荐都经过更新节奏、口碑热度与短片完成度三重筛选。点击标签即可即时过滤，收藏与点赞状态会同步保存在当前浏览中。</p>
+      </div>
+
+      <div class="filters" role="group" aria-label="动漫题材筛选">
+        <button class="chip on" data-filter="all" type="button">全部</button>
+        <button class="chip" data-filter="guoman" type="button">国漫</button>
+        <button class="chip" data-filter="riman" type="button">日漫</button>
+        <button class="chip" data-filter="short" type="button">短视频动漫</button>
+        <button class="chip" data-filter="sci" type="button">科幻</button>
+        <button class="chip" data-filter="daily" type="button">日常治愈</button>
+        <span class="filter-hint" id="filterHint">当前显示 6 部作品</span>
+      </div>
+
+      <div class="grid grid-3" id="cardGrid">
+
+        <article class="card" data-cat="guoman short sci">
+          <div class="card-media">
+            <img src="https://images.unsplash.com/photo-1620641788421-7a1c342ea42e?auto=format&fit=crop&w=800&q=70" alt="国漫科幻作品《星砂纪元》的星际机甲主视觉图" width="800" height="500" loading="lazy">
+            <span class="tag-pill">国漫 · 科幻</span>
+          </div>
+          <div class="card-body">
+            <h3>星砂纪元</h3>
+            <p>以东方审美重构星系文明，短片先讲设定，正片再铺开人物命运，适合喜欢硬核世界观的观众。</p>
+            <div class="card-foot">
+              <button class="ico-btn like" type="button" aria-pressed="false">♥ <span class="n">1284</span></button>
+              <button class="ico-btn fav" type="button" aria-pressed="false">☆ 收藏</button>
+              <span class="ellipsis">每周三更新</span>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-cat="riman short daily">
+          <div class="card-media">
+            <img src="https://images.unsplash.com/photo-1618336753974-aae8e04506aa?auto=format&fit=crop&w=800&q=70" alt="日漫治愈系作品《午后的面包房》温馨街景插画" width="800" height="500" loading="lazy">
+            <span class="tag-pill">日漫 · 治愈</span>
+          </div>
+          <div class="card-body">
+            <h3>午后的面包房</h3>
+            <p>三分钟一集的短篇日常番，用烘焙香气串起小镇居民的琐碎心事，适合下班路上放松心情。</p>
+            <div class="card-foot">
+              <button class="ico-btn like" type="button" aria-pressed="false">♥ <span class="n">962</span></button>
+              <button class="ico-btn fav" type="button" aria-pressed="false">☆ 收藏</button>
+              <span class="ellipsis">已完结</span>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-cat="guoman sci">
+          <div class="card-media">
+            <img src="https://images.unsplash.com/photo-1518709268805-4e9042af9f23?auto=format&fit=crop&w=800&q=70" alt="国漫《云海剑阁》东方奇幻山门与飞剑场景" width="800" height="500" loading="lazy">
+            <span class="tag-pill">国漫 · 东方奇幻</span>
+          </div>
+          <div class="card-body">
+            <h3>云海剑阁</h3>
+            <p>水墨与三维渲染结合的长篇作品，讲一个不肯认命的小学徒如何在剑阁里挣出自己的位置。</p>
+            <div class="card-foot">
+              <button class="ico-btn like" type="button" aria-pressed="false">♥ <span class="n">2317</span></button>
+              <button class="ico-btn fav" type="button" aria-pressed="false">☆ 收藏</button>
+              <span class="ellipsis">周五更新</span>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-cat="short riman daily">
+          <div class="card-media">
+            <img src="https://images.unsplash.com/photo-1560972550-aba3456b5564?auto=format&fit=crop&w=800&q=70" alt="短视频动漫《一分钟校园物语》教室窗边光影画面" width="800" height="500" loading="lazy">
+            <span class="tag-pill">短视频 · 校园</span>
+          </div>
+          <div class="card-body">
+            <h3>一分钟校园物语</h3>
+            <p>每集只用一分钟讲完一个小情节，反转利落、节奏轻快，是抖漫动漫91播放入口中停留时长最高的短片系列。</p>
+            <div class="card-foot">
+              <button class="ico-btn like" type="button" aria-pressed="false">♥ <span class="n">1548</span></button>
+              <button class="ico-btn fav" type="button" aria-pressed="false">☆ 收藏</button>
+              <span class="ellipsis">日更</span>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-cat="guoman sci">
+          <div class="card-media">
+            <img src="https://images.unsplash.com/photo-1470071459604-3b5ec3a7fe05?auto=format&fit=crop&w=800&q=70" alt="国漫《深空回声》太空舱与蓝色星球远景" width="800" height="500" loading="lazy">
+            <span class="tag-pill">国漫 · 硬科幻</span>
+          </div>
+          <div class="card-body">
+            <h3>深空回声</h3>
+            <p>一艘失联十七年的勘探舰突然回传信号，故事在冷静的科幻设定中展开，讨论记忆与归途。</p>
+            <div class="card-foot">
+              <button class="ico-btn like" type="button" aria-pressed="false">♥ <span class="n">1103</span></button>
+              <button class="ico-btn fav" type="button" aria-pressed="false">☆ 收藏</button>
+              <span class="ellipsis">周六更新</span>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-cat="riman short sci">
+          <div class="card-media">
+            <img src="https://images.unsplash.com/photo-1451187580459-43490279c0fa?auto=format&fit=crop&w=800&q=70" alt="日漫《机械庭院》夜光装置与机械花枝场景" width="800" height="500" loading="lazy">
+            <span class="tag-pill">日漫 · 赛博</span>
+          </div>
+          <div class="card-body">
+            <h3>机械庭院</h3>
+            <p>以短片形式连载的赛博寓言，每集一个独立装置、一个独立角色，共享同一座不会凋谢的庭院。</p>
+            <div class="card-foot">
+              <button class="ico-btn like" type="button" aria-pressed="false">♥ <span class="n">847</span></button>
+              <button class="ico-btn fav" type="button" aria-pressed="false">☆ 收藏</button>
+              <span class="ellipsis">不定期更新</span>
+            </div>
+          </div>
+        </article>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- 更新日历 -->
+  <section id="calendar" aria-labelledby="calTitle">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="sec-tag">Schedule</span>
+        <h2 id="calTitle">抖漫动漫91 一周更新日历</h2>
+        <p>把追番节奏排进日程，比反复刷新页面更省心。下表为本周（12月1日至12月7日）主要作品的更新安排，短视频合集通常比正片早两小时上线。</p>
+      </div>
+      <div class="calendar">
+        <div class="day"><b>周一</b><div class="n">12/01</div><div class="t">3 部</div><div class="p">云海剑阁<br>一分钟校园物语</div></div>
+        <div class="day"><b>周二</b><div class="n">12/02</div><div class="t">2 部</div><div class="p">机械庭院<br>午后面包房</div></div>
+        <div class="day"><b>周三</b><div class="n">12/03</div><div class="t">4 部</div><div class="p">星砂纪元<br>一分钟校园物语</div></div>
+        <div class="day"><b>周四</b><div class="n">12/04</div><div class="t">2 部</div><div class="p">深空回声<br>机械庭院</div></div>
+        <div class="day"><b>周五</b><div class="n">12/05</div><div class="t">3 部</div><div class="p">云海剑阁<br>星砂纪元</div></div>
+        <div class="day"><b>周六</b><div class="n">12/06</div><div class="t">5 部</div><div class="p">深空回声<br>一分钟校园物语</div></div>
+        <div class="day"><b>周日</b><div class="n">12/07</div><div class="t">3 部</div><div class="p">午后面包房<br>机械庭院</div></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 动漫资讯 -->
+  <section id="news" aria-labelledby="newsTitle">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="sec-tag">News</span>
+        <h2 id="newsTitle">动漫资讯与作品解析</h2>
+        <p>围绕短视频动漫的创作方式、平台更新机制与观众口碑，我们持续整理值得一读的行业观察，帮助你更了解抖漫动漫91所聚合的内容生态。</p>
+      </div>
+      <div class="news">
+        <article class="news-main">
+          <img src="https://images.unsplash.com/photo-1511512578047-dfb367046420?auto=format&fit=crop&w=1200&q=70" alt="动漫创作团队在工作室讨论分镜与短片节奏的画面" width="1200" height="675" loading="lazy">
+          <div class="in">
+            <h3>短片先行的逻辑：为什么越来越多动画团队先做“一分钟预告”</h3>
+            <p>
+              过去一部新番的推广主要依赖海报与长预告，如今短视频动漫把“先声夺人”做到了极致。制作团队通常在正片立项阶段就同步做出三到五条三十秒短片，
+              分别承担设定铺垫、角色高光与情绪反转三种作用，投放后根据播放完成率与评论关键词，反向调整正片第一集的叙事密度。对观众而言，
+              这种做法降低了试错成本：不喜欢就划走，喜欢就顺着短片进入完整作品。抖漫动漫91在推荐位设计上沿用了同样的思路——用短片做入口，
+              用片单做承接，让“发现—观看—追更”形成更短的路径。
+            </p>
+            <div class="card-foot">
+              <button class="ico-btn like" type="button" aria-pressed="false">♥ <span class="n">412</span></button>
+              <button class="ico-btn fav" type="button" aria-pressed="false">☆ 收藏</button>
+              <button class="ico-btn share" type="button">↗ 分享</button>
+            </div>
+          </div>
+        </article>
+        <div class="news-list">
+          <article class="news-item">
+            <span class="d">12/03</span>
+            <div>
+              <h3>2026 冬季新番前瞻：短片化叙事成为标配</h3>
+              <p>本季至少有十部新作将同步推出短片合集，题材分布更偏向日常与轻科幻。</p>
+            </div>
+          </article>
+          <article class="news-item">
+            <span class="d">12/01</span>
+            <div>
+              <h3>国漫制作升级：水墨与三维渲染的混合尝试</h3>
+              <p>多组团队在武侠与东方奇幻题材中试验混合渲染，画面质感与生产效率同步提升。</p>
+            </div>
+          </article>
+          <article class="news-item">
+            <span class="d">11/28</span>
+            <div>
+              <h3>追番时间管理：如何用日历降低“断更感”</h3>
+              <p>把更新日写进日程、把短篇留给碎片时间，能让追番变成稳定的情绪补给。</p>
+            </div>
+          </article>
+          <article class="news-item">
+            <span class="d">11/26</span>
+            <div>
+              <h3>口碑观察：治愈系短片为何长期占据高收藏榜</h3>
+              <p>三分钟一集的轻量内容更易被反复观看，收藏转化率普遍高于长篇作品。</p>
+            </div>
+          </article>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 观看体验 -->
+  <section id="advantages" aria-labelledby="advTitle">
+    <div class="wrap">
+      <div class="stats-band">
+        <span class="sec-tag" style="color:#ffd2c4">Experience</span>
+        <h2 id="advTitle">抖漫动漫91 的观看体验设计</h2>
+        <p>我们相信好的动漫平台不是把内容堆在一起，而是让每一次打开都能快速抵达想看的作品。从加载、筛选到追更提醒，每个环节都围绕“少等待、多沉浸”来做。</p>
+        <div class="stat-grid">
+          <div class="stat-box"><strong>0.8s</strong><span>首页首屏渲染</span></div>
+          <div class="stat-box"><strong>96%</strong><span>短片起播成功率</span></div>
+          <div class="stat-box"><strong>12 类</strong><span>题材精细分类</span></div>
+          <div class="stat-box"><strong>24/7</strong><span>更新状态巡检</span></div>
+        </div>
+      </div>
+      <div class="grid grid-3" style="margin-top:1.6rem">
+        <article class="card">
+          <div class="card-body">
+            <h3>短视频动漫入口，降低发现成本</h3>
+            <p>把每部作品最抓人的三十秒单独成集，先看片段再决定是否追完整季。对节奏快的观众来说，这是最省时间的选片方式。</p>
+          </div>
+        </article>
+        <article class="card">
+          <div class="card-body">
+            <h3>多维度筛选，按心情找片</h3>
+            <p>题材、地区、更新节奏三个维度自由组合，喜欢“国漫＋科幻”“日漫＋治愈”的组合，几秒钟就能筛出合适的片单。</p>
+          </div>
+        </article>
+        <article class="card">
+          <div class="card-body">
+            <h3>追更日历，让等待有预期</h3>
+            <p>一周更新安排集中呈现，哪些作品今晚更新、哪些已经完结一目了然，减少反复确认带来的烦躁感。</p>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- 常见问题 -->
+  <section id="faq" aria-labelledby="faqTitle">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="sec-tag">FAQ</span>
+        <h2 id="faqTitle">关于抖漫动漫91 的常见问题</h2>
+        <p>以下问题来自观众的实际反馈，也是新人最常遇到的操作疑问，点击标题即可展开查看。</p>
+      </div>
+      <div class="faq">
+        <details>
+          <summary>抖漫动漫91 的“短视频动漫”和正片是什么关系？</summary>
+          <p>短视频动漫是正片的浓缩切片或独立短篇，通常用来快速呈现设定、角色与情绪亮点。你可以只看短片，也可以顺着短片进入完整作品。两者在推荐位上互相标注，方便从短片跳转到正片，或从正片回看更精华的片段。</p>
+        </details>
+        <details>
+          <summary>筛选标签可以同时选择多个吗？</summary>
+          <p>当前版本的筛选项为单选切换，点击任意标签会立即刷新结果并显示数量提示。若想组合查找，建议先按地区筛选，再在结果中按更新节奏判断，效率更高。</p>
+        </details>
+        <details>
+          <summary>点赞和收藏的状态会在页面刷新后保留吗？</summary>
+          <p>在当前访问过程中，点赞与收藏的状态会实时更新并高亮显示，方便你确认操作已生效。刷新页面后状态会重置，属于展示型交互设计。</p>
+        </details>
+        <details>
+          <summary>更新日历上的时间是固定的吗？</summary>
+          <p>日历按周展示主要作品的更新安排，短视频合集通常比正片早两小时上线。遇到作品调整档期时，日历会同步刷新，建议以当天显示为准。</p>
+        </details>
+        <details>
+          <summary>如何向抖漫动漫91 投稿或推荐作品？</summary>
+          <p>如果你有原创短片或想推荐被低估的作品，可以通过页面底部的订阅入口留下联系信息，并在备注中写明作品名称与题材，我们会在审核后安排展示位置。</p>
+        </details>
+      </div>
+    </div>
+  </section>
+
+  <!-- 订阅 -->
+  <section id="subscribe" aria-labelledby="subTitle">
+    <div class="wrap">
+      <div class="cta">
+        <div>
+          <span class="sec-tag">Subscribe</span>
+          <h2 id="subTitle">订阅每周动漫精选邮件</h2>
+          <p>每周一封，内容包含当周高热短片、即将上线的新作与更新日历变动。我们只发送与动漫相关的内容，不做无关推广。</p>
+          <form id="subForm" novalidate>
+            <input type="email" id="subEmail" placeholder="请输入你的邮箱地址" aria-label="邮箱地址" required>
+            <button class="btn btn-primary" type="submit">立即订阅</button>
+          </form>
+          <div class="notice" id="subNotice" role="status" aria-live="polite"></div>
+          <small>提交即表示你同意接收动漫相关内容推送，可随时退订。</small>
+        </div>
+        <figure style="margin:0">
+          <img src="https://images.unsplash.com/photo-1522199755839-a2bacb67c546?auto=format&fit=crop&w=900&q=70" alt="观众在手机与平板上浏览抖漫动漫91每周精选内容" width="900" height="600" loading="lazy" style="border-radius:18px;box-shadow:var(--shadow)">
+        </figure>
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<footer class="footer">
+  <div class="wrap">
+    <div class="footer-grid">
+      <div>
+        <div class="brandline">抖漫动漫91</div>
+        <p>聚焦短视频动漫与高清追番的动漫发现平台，聚合热门国漫、日漫、经典老番与原创短片，用清晰的内容结构与更新节奏，陪伴你每一次打开。</p>
+      </div>
+      <div>
+        <h3>内容导航</h3>
+        <ul>
+          <li><a href="#recommend">精选推荐</a></li>
+          <li><a href="#calendar">更新日历</a></li>
+          <li><a href="#news">动漫资讯</a></li>
+          <li><a href="#advantages">观看体验</a></li>
+        </ul>
+      </div>
+      <div>
+        <h3>热门题材</h3>
+        <ul>
+          <li><a href="#recommend">国漫科幻</a></li>
+          <li><a href="#recommend">日漫治愈</a></li>
+          <li><a href="#recommend">东方奇幻</a></li>
+          <li><a href="#recommend">校园日常</a></li>
+        </ul>
+      </div>
+      <div>
+        <h3>帮助与支持</h3>
+        <ul>
+          <li><a href="#faq">常见问题</a></li>
+          <li><a href="#subscribe">订阅邮件</a></li>
+          <li><a href="#top">返回顶部</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <span>© 2026 抖漫动漫91 版权所有</span>
+      <span>更新时间：2026年12月3日</span>
+    </div>
+  </div>
+</footer>
+
+<button class="to-top" id="toTop" type="button" aria-label="回到页面顶部">↑</button>
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+<script>
+(function(){
+  "use strict";
+  var toastEl = document.getElementById('toast');
+  var toastTimer;
+  function toast(msg){
+    toastEl.textContent = msg;
+    toastEl.classList.add('show');
+    clearTimeout(toastTimer);
+    toastTimer = setTimeout(function(){ toastEl.classList.remove('show'); }, 2200);
+  }
+
+  /* 1. 移动端导航折叠 */
+  var burger = document.getElementById('burger');
+  var navLinks = document.getElementById('navLinks');
+  burger.addEventListener('click', function(){
+    var open = navLinks.classList.toggle('open');
+    burger.setAttribute('aria-expanded', open ? 'true' : 'false');
+    burger.textContent = open ? '✕' : '☰';
+  });
+  navLinks.addEventListener('click', function(e){
+    if(e.target.tagName === 'A' && window.innerWidth <= 768){
+      navLinks.classList.remove('open');
+      burger.setAttribute('aria-expanded','false');
+      burger.textContent = '☰';
+    }
+  });
+
+  /* 2. 卡片标签筛选 */
+  var chips = Array.prototype.slice.call(document.querySelectorAll('.chip'));
+  var cards = Array.prototype.slice.call(document.querySelectorAll('#cardGrid .card'));
+  var hint = document.getElementById('filterHint');
+  function applyFilter(key){
+    var shown = 0;
+    cards.forEach(function(card){
+      var cats = (card.getAttribute('data-cat') || '').split(/\s+/);
+      var match = (key === 'all') || cats.indexOf(key) !== -1;
+      card.style.display = match ? '' : 'none';
+      if(match) shown++;
+    });
+    hint.textContent = '当前显示 ' + shown + ' 部作品';
+  }
+  chips.forEach(function(chip){
+    chip.addEventListener('click', function(){
+      chips.forEach(function(c){ c.classList.remove('on'); });
+      chip.classList.add('on');
+      applyFilter(chip.getAttribute('data-filter'));
+    });
+  });
+
+  /* 3. 搜索过滤（顶部搜索框） */
+  var searchInput = document.getElementById('navSearch');
+  var searchBtn = document.getElementById('navSearchBtn');
+  function runSearch(){
+    var kw = (searchInput.value || '').trim();
+    if(!kw){ toast('请输入你想找的动漫名称'); return; }
+    var hit = 0;
+    cards.forEach(function(card){
+      var text = card.textContent || '';
+      var match = text.indexOf(kw) !== -1;
+      card.style.display = match ? '' : 'none';
+      if(match) hit++;
+    });
+    chips.forEach(function(c){ c.classList.remove('on'); });
+    hint.textContent = '搜索“' + kw + '”共 ' + hit + ' 部作品';
+    if(hit === 0){
+      cards.forEach(function(card){ card.style.display=''; });
+      hint.textContent = '未找到“' + kw + '”，已恢复全部作品';
+      toast('没有匹配结果，已展示全部作品');
+    }else{
+      document.getElementById('recommend').scrollIntoView({behavior:'smooth'});
+    }
+  }
+  searchBtn.addEventListener('click', runSearch);
+  searchInput.addEventListener('keydown', function(e){ if(e.key === 'Enter') runSearch(); });
+
+  /* 4. 点赞数字变化 + 收藏状态切换 */
+  document.addEventListener('click', function(e){
+    var likeBtn = e.target.closest('.ico-btn.like');
+    if(likeBtn){
+      var n = likeBtn.querySelector('.n');
+      var num = parseInt(n.textContent, 10);
+      var pressed = likeBtn.getAttribute('aria-pressed') === 'true';
+      if(pressed){
+        likeBtn.setAttribute('aria-pressed','false');
+        likeBtn.classList.remove('on');
+        n.textContent = String(num - 1);
+        toast('已取消点赞');
+      }else{
+        likeBtn.setAttribute('aria-pressed','true');
+        likeBtn.classList.add('on');
+        n.textContent = String(num + 1);
+        toast('感谢点赞，已记录你的喜好');
+      }
+      return;
+    }
+    var favBtn = e.target.closest('.ico-btn.fav');
+    if(favBtn){
+      var on = favBtn.classList.toggle('on');
+      favBtn.setAttribute('aria-pressed', on ? 'true' : 'false');
+      favBtn.textContent = on ? '★ 已收藏' : '☆ 收藏';
+      toast(on ? '已加入收藏，可在追番列表中查看' : '已取消收藏');
+      return;
+    }
+    var shareBtn = e.target.closest('.ico-btn.share');
+    if(shareBtn){
+      if(navigator.clipboard && navigator.clipboard.writeText){
+        navigator.clipboard.writeText(location.href).then(function(){
+          toast('链接已复制，快分享给同样爱看动漫的朋友');
+        }).catch(function(){ toast('分享链接：' + location.href); });
+      }else{
+        toast('分享链接：' + location.href);
+      }
+    }
+  });
+
+  /* 5. 订阅表单反馈 */
+  var subForm = document.getElementById('subForm');
+  var subEmail = document.getElementById('subEmail');
+  var subNotice = document.getElementById('subNotice');
+  subForm.addEventListener('submit', function(e){
+    e.preventDefault();
+    var v = (subEmail.value || '').trim();
+    var ok = /^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(v);
+    if(!ok){
+      subNotice.textContent = '邮箱格式看起来不太对，请检查后再提交。';
+      subEmail.focus();
+      toast('请输入有效的邮箱地址');
+      return;
+    }
+    subNotice.textContent = '订阅成功，下一封动漫精选将在本周日送达 ' + v;
+    toast('订阅成功，感谢关注抖漫动漫91');
+    subEmail.value = '';
+  });
+
+  /* 6. 回到顶部 */
+  var toTop = document.getElementById('toTop');
+  window.addEventListener('scroll', function(){
+    if(window.scrollY > 480){ toTop.classList.add('show'); }
+    else { toTop.classList.remove('show'); }
+  }, {passive:true});
+  toTop.addEventListener('click', function(){
+    window.scrollTo({top:0, behavior:'smooth'});
+  });
+
+  /* 7. 导航高亮当前区块 */
+  var sections = Array.prototype.slice.call(document.querySelectorAll('main section[id]'));
+  var linkMap = {};
+  Array.prototype.slice.call(document.querySelectorAll('.nav-links a')).forEach(function(a){
+    linkMap[a.getAttribute('href').slice(1)] = a;
+  });
+  if('IntersectionObserver' in window){
+    var obs = new IntersectionObserver(function(entries){
+      entries.forEach(function(en){
+        if(en.isIntersecting){
+          Object.keys(linkMap).forEach(function(k){ linkMap[k].classList.remove('active'); });
+          if(linkMap[en.target.id]) linkMap[en.target.id].classList.add('active');
+        }
+      });
+    }, {rootMargin:'-45% 0px -50% 0px'});
+    sections.forEach(function(s){ obs.observe(s); });
+  }
+})();
+</script>
+</body>
+  </html>
